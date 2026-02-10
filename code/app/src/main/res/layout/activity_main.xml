@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:paddingTop="48dp">
+
+    <Button
+        android:id="@+id/btnSummaryTab"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Emotion Log"
+        android:textColor="#FFFFFF"
+        android:layout_margin="16dp"
+        android:layout_alignParentTop="true" />
+
+    <!-- Emotion Selection Layout -->
+    <ScrollView
+        android:id="@+id/emotionScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/btnSummaryTab"
+        android:fillViewport="true"
+        android:visibility="visible">
+
+        <GridLayout
+            android:id="@+id/emotionGrid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:padding="16dp"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false">
+            <!-- Buttons will be added here -->
+        </GridLayout>
+    </ScrollView>
+
+    <!-- Summary Layout -->
+    <ScrollView
+        android:id="@+id/summaryScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/btnSummaryTab"
+        android:fillViewport="true"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/summaryContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+            <!-- Log entries will be added here -->
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>
